@@ -1,0 +1,86 @@
+CI : Continuous integration 
+CD : Continuous delivery 	: After CI, manual step involved to perform deployment 
+	  Continuous deployment : after CI deployment happens automatically. No manual actions. 
+	  
+	  
+	  
+Waterfall Methodology : if we have a 10-page website, we take the requirement for 10 pages, we build 10 pages, we test 10 pages, and we deliver 10 pages to the end client. If the client is not satisfied, the entire process starts from scratch again. 
+
+Agile Methodology : if we have a 10-page website, we take only one web page at a time. We involve the client in daily development. We review based on a sprint. We can take one page for one sprint. We can review, take feedback, and add improvements without any delays. 
+
+Sprint Planning : set sprint goal.. Product backlog items. Sprint plan..  (2 - 3 weeks)
+Daily Scrum call : mostly a 10- to 15-minute meeting to know developers' progress towards the sprint goal..
+Sprint Review : analyse the sprint outcome, plan for the next sprint, and analyse product backlogs. 
+Sprint retrospective : review all the backlog items and plan its development, and plan to increase the quality of the application. 
+
+DevOps Methodology : 
+- Manual build process eliminated 
+- Slow release cycle issue fixed
+- Early issue detection 
+- CICD
+
+GHA / GitHub Actions : GHA is a CICD platform build on Github. Based on changes happening in our code, GHA will automate the jobs like build, test, and deploy. 
+
+- Native Github integrations.
+- YAML Configuration.
+- GHA has lot of pre-build actions. Repeated or reusable steps made as an action. This can save a lot of time. 
+- Multi-OS matrix : windows OS.. Ubuntu OS.. Mac OS.. Node v16, Node v20, Node v22, Node v24..
+- If you are using a public repository you get unlimited runs. For private repositories, only 2,000 minutes / Month.
+
+---
+
+workflow
+event
+job
+step
+runner 
+
+---
+
+workflow : a job to automate our processes. We can define the entire process in a single YAML file. 
+File location should be : repo --> .github / workflows / abc.yaml
+
+---
+
+Event : an event is a trigger that starts the workflow. 
+
+push 					: when any code changes are pushed to the repository 
+Pull Request 		: so when any PR is created 
+schedule				: run at specific time intervals using cron.
+Workflow despatch	: manually triggered by a user 
+
+---
+
+job : a job contains multiple steps that run to perform the required activity. One job can contain multiple steps. 
+One workflow can contain multiple jobs as well. 
+
+Step : a single task inside a job 
+
+---
+
+Runner : this is a small VM / virtual machine, or micro-VM. This executes our jobs. 
+
+GitHub-hosted runner : GitHub will provide this. (public reo : unlimited runs.. Private repo: 2000 Min/Month)
+Self Hosted runner : we can configure our server / desktop / ec2 to perform the jobs. We are providing the required hardware to run the job so we call it a self-hosted runner. 
+
+---
+
+Github marketplace actions : an action is a reusable piece of code that does a particular task. Instead of writing multiple steps to perform an activity, we can prepare an action and directly use it. So, all the steps happen with that action name itself. 
+
+actions/checkout@v7
+gitleaks/gitleaks-action@v3
+
+---
+
+
+
+
+
+
+
+
+
+
+
+
+
