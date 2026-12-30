@@ -458,8 +458,9 @@ sudo useradd avinash
 
 sudo useradd -m avinash 						: Create a user along with a home directory. Most of the time a home directory is not required, as it is automatically created. 
 
-sudo useradd -c "linux demo awar11" avinash		: Create a user with a comment. 
+sudo usermod -c "linux demo awar11" avinash		: Create a user with a comment. 
 
+getent passwd avinash                           : To view the user comment.
 sudo useradd -M aravind							: Create a user without a home directory. 
 
 
